@@ -2,7 +2,7 @@
 
 **The companies that actually sponsor H-1B visas for software, data, AI and product roles — ranked by how many they filed, whether they hire people who need a first visa or mostly transfers, and what they pay.** Updated daily.
 
-> Last updated **2026-11-28** · 1,196 employers with tech filings · 19,842 open tech roles checked for sponsorship at 363 companies
+> Last updated **2026-11-29** · 1,196 employers with tech filings · 19,842 open tech roles checked for sponsorship at 363 companies
 
 Most job postings say nothing about sponsorship — roughly 9 in every 10. So the useful question isn't what a posting says; it's what the employer has actually filed. This list is built from employers' own certified H-1B filings for tech roles.
 
